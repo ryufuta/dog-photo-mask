@@ -1,4 +1,4 @@
-type sizes = {
+type Sizes = {
   containerWidth: number;
   containerHeight: number;
   imageWidth: number;
@@ -10,7 +10,7 @@ export function calculateImageLayout({
   containerHeight,
   imageWidth,
   imageHeight,
-}: sizes) {
+}: Sizes) {
   const scale = Math.min(
     containerWidth / imageWidth,
     containerHeight / imageHeight,
