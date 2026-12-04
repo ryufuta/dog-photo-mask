@@ -40,7 +40,3 @@ The MediaPipe project and the BlazeFace model card identify these materials as A
 The GitHub logo and related marks are trademarks of GitHub, Inc.
 They are not covered by this project’s MIT License.
 Use is subject to [GitHub’s brand guidelines](https://brand.github.com/foundations/logo); this project is not endorsed by or affiliated with GitHub.
-
-## npm dependencies
-
-The licenses of npm dependencies included in the production bundle are listed in [npm-dependencies.md](licenses/npm-dependencies.md).
