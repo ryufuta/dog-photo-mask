@@ -102,4 +102,5 @@ pnpm deploy
 
 ## ライセンス
 
-[MIT License](LICENSE)
+このプロジェクト独自のコードは[MIT License](LICENSE)で公開しています。
+同梱している第三者の画像、フォント、MediaPipe関連ファイルには個別のライセンスや利用条件があります。詳細は[サードパーティライセンス](public/THIRD-PARTY-NOTICES.md)を確認してください。
