@@ -13,6 +13,7 @@ const uploadSourceMaps = process.env.SENTRY_UPLOAD_SOURCEMAPS === 'true';
 export default defineConfig({
   build: {
     sourcemap: uploadSourceMaps ? 'hidden' : false,
+    license: { fileName: 'licenses/npm-dependencies.md' },
   },
   plugins: [
     react(),
