@@ -2,8 +2,9 @@ export function TermsContent() {
   return (
     <div className="modal-scroll -mx-4 max-h-[50vh] overflow-y-auto px-4 text-sm leading-7 md:text-base">
       <p className="mb-5">
-        この利用規約（以下「本規約」といいます。）は、Dog Photo
-        Mask（以下「本サービス」といいます。）の利用条件を定めるものです。本サービスを利用する方（以下「利用者」といいます。）は、本規約に同意のうえ、本サービスをご利用ください。
+        {
+          'この利用規約（以下「本規約」といいます。）は、Dog Photo Mask（以下「本サービス」といいます。）の利用条件を定めるものです。本サービスを利用する方（以下「利用者」といいます。）は、本規約に同意のうえ、本サービスをご利用ください。'
+        }
       </p>
 
       <h3 className="mt-7 mb-3 text-lg leading-snug font-semibold">
@@ -11,8 +12,7 @@ export function TermsContent() {
       </h3>
       <ol className="mb-5 list-outside list-decimal space-y-2 pl-6 marker:font-medium">
         <li>
-          本サービスは、利用者が選択した画像について、画像内の人物の顔を自動検出し、スタンプを配置・編集することで、画像を加工できる
-          Web アプリケーションです。
+          本サービスは、利用者が選択した画像について、画像内の人物の顔を自動検出し、スタンプを配置・編集することで、画像を加工できるWebアプリケーションです。
         </li>
         <li>
           本サービスは無料で提供します。ただし、本サービスの利用に必要な通信料等は、利用者の負担とします。
